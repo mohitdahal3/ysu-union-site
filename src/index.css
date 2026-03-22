@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+}
+
+@layer base {
+  :root {
+    --background: #050508;
+    --foreground: #f0f0f5;
+    --grid-color: rgba(255, 255, 255, 0.04);
+    --grid-size: 48px;
+    --accent: #60a5fa;
+    --accent-glow: rgba(96, 165, 250, 0.4);
+    --warm: #f59e0b;
+    --warm-glow: rgba(245, 158, 11, 0.3);
+    --font-heading: 'Space Grotesk', system-ui, sans-serif;
+    --font-body: 'Source Serif 4', Georgia, serif;
+    --font-mono: 'Space Grotesk', ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    background-image: 
+      linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+    background-size: var(--grid-size) var(--grid-size);
+    background-position: center top;
+    background-attachment: fixed;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+  }
+}
+
+@layer utilities {
+  .glow-text {
+    text-shadow: 0 0 20px var(--accent-glow), 0 0 60px rgba(96, 165, 250, 0.15);
+  }
+  .glow-warm {
+    text-shadow: 0 0 20px var(--warm-glow), 0 0 60px rgba(245, 158, 11, 0.1);
+  }
+  .glow-box {
+    box-shadow: 0 0 20px var(--accent-glow), inset 0 0 10px rgba(255,255,255,0.03);
+  }
+  .panel {
+    @apply border border-white/10 bg-black/50 backdrop-blur-md rounded-2xl p-8 relative overflow-hidden;
+  }
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .section-padding {
+    @apply py-24 md:py-32;
+  }
+}
