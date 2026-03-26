@@ -35,12 +35,20 @@ export default function WhyItMatters() {
             transition={{ duration: 0.5 }}
             className="text-slate-300 leading-[1.85] text-[17px]"
           >
-            In physics, there is a concept called entropy. Left alone, systems do not maintain their order.
+            {/* In physics, there is a concept called entropy. Left alone, systems do not maintain their order.
             They drift toward disorder. A hot room cools. A structured system decays. Order requires energy
             to sustain it. The rights won through decades of organizing are no different. They do not 
             persist because they were written down somewhere. They persist because people continue to show
             up, continue to push, continue to apply the energy that keeps the system from collapsing
-            back into chaos. A union is that energy.
+            back into chaos. A union is that energy. */}
+
+            In physics, there is a concept called entropy. Left alone, systems do not maintain their order.
+            They drift toward disorder. A hot room cools. A structured system decays. Order is something that must
+            be continuously sustained by energy flowing in just the right way through a system. The rights won through decades of organizing
+            are no different. They do not persist because they were written down somewhere. They persist because
+            people continue to show up, continue to push, continue to participate, maintaining the flow that keeps
+            the system from collapsing back into chaos. A union is that flow.
+
           </motion.p>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
